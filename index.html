@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Life Eco — Email confirmation</title>
+<title>Budgetakias — Email confirmation</title>
 <style>
   :root {
     --brand: #2D3C59;
@@ -95,7 +95,7 @@
     </svg>
     <h1 id="headline">Checking your link…</h1>
     <p id="detail"></p>
-    <a class="app" id="open" href="com.economichelper://login-callback">Open Life Eco</a>
+    <a class="app" id="open" href="com.economichelper://login-callback">Open Budgetakias</a>
     <p class="hint" id="hint">If the app doesn’t open, launch it from your home screen and sign in.</p>
     <div class="brandline">Life&nbsp;Eco</div>
   </main>
@@ -137,7 +137,7 @@
   // the link is spent, and the account is very likely ready.
   if (!err) {
     headline.textContent = 'Your email is verified';
-    detail.textContent = 'You can sign in to Life Eco now.';
+    detail.textContent = 'You can sign in to Budgetakias now.';
   } else if (code === 'otp_expired' || code === 'access_denied' || err === 'access_denied') {
     headline.textContent = 'This link has already been used';
     detail.textContent =
@@ -180,12 +180,12 @@
   if (!mobile) {
     open.style.display = 'none';
     document.getElementById('hint').textContent =
-      'Open Life Eco on your phone and sign in.';
+      'Open Budgetakias on your phone and sign in.';
   } else if (!err) {
     // The wording is a claim about what the tap DOES. Promising to "open the
     // app" understates a button that now signs the user in, and a user who
     // does not expect to be signed in is a user who taps something else.
-    open.textContent = 'Continue in Life Eco';
+    open.textContent = 'Continue in Budgetakias';
     document.getElementById('hint').textContent =
       'This takes you straight back into the app - no need to sign in again.';
   }
