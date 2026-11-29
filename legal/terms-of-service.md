@@ -9,7 +9,7 @@ These are the terms you agree to by using Budgetakias. In short: it is a noteboo
 
 These terms are an agreement between you and Budgetakias, the provider of the Budgetakias app. By creating an account or using the app you accept them. If you do not accept them, do not use the app.
 
-## What Budgetakias is — and what it is not
+## What Budgetakias is, and what it is not
 
 Budgetakias is a tool for recording what you spend and earn, arranging it into categories, accounts, goals and debts, and looking at the result. Everything in it is something you typed, something you imported from your own bank statement, or something arithmetic did to what you typed.
 
@@ -37,7 +37,7 @@ You can export all of it, whenever you like, from Profile → Manage account →
 
 ## Feedback and support
 
-Feedback you send is anonymous unless you attach your details — the row carries no link to your account, which is why we cannot reply to it and cannot delete it on request. A support request names you, so we can answer it and you can read back what you sent.
+Feedback you send is anonymous unless you attach your details: the row carries no link to your account, which is why we cannot reply to it and cannot delete it on request. A support request names you, so we can answer it and you can read back what you sent.
 
 If you suggest an improvement, we may build it, and you are not owed payment or credit for having suggested it. That is not a claim on anything you own; it is only that an idea in a feedback box does not become a contract.
 
@@ -45,7 +45,7 @@ If you suggest an improvement, we may build it, and you are not owed payment or 
 
 Do not use the app to break the law. Do not try to reach another user's data, probe or overload the service, or work around its limits. Do not upload files you have no right to share, or that are malicious. Do not resell the app or present it as your own. Do not upload a bank-statement import that is not your own or that you have no right to use.
 
-Automated bulk use — scripts filing entries, requests or support tickets in volume — is not permitted.
+Automated bulk use (scripts filing entries, requests or support tickets in volume) is not permitted.
 
 ## Price
 
@@ -63,7 +63,7 @@ Keep your own records of anything that matters. The export exists so that this i
 
 ## Liability
 
-To the fullest extent the law allows, we are not liable for indirect or consequential loss, for lost profit, or for a decision you took on the strength of a figure in the app. Nothing here limits liability that cannot lawfully be limited — including for death or personal injury caused by negligence, for fraud, or under consumer law rights you have that cannot be signed away.
+To the fullest extent the law allows, we are not liable for indirect or consequential loss, for lost profit, or for a decision you took on the strength of a figure in the app. Nothing here limits liability that cannot lawfully be limited, including for death or personal injury caused by negligence, for fraud, or under consumer law rights you have that cannot be signed away.
 
 If you are a consumer in the EU, your statutory rights are unaffected by anything in these terms.
 

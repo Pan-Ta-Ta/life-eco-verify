@@ -73,7 +73,7 @@
     // and handed the raw file, which is the document itself.
     host.innerHTML =
       '<h1>' + escapeHtml(TITLE) + '</h1>' +
-      '<p>We could not load the ' + escapeHtml(NAME) + ' just now — you may ' +
+      '<p>We could not load the ' + escapeHtml(NAME) + ' just now. You may ' +
       'be offline, or the page may have failed to reach the file.</p>' +
       '<p>You can read the document directly: ' +
       '<a href="' + escapeHtml(SOURCE) + '">' + escapeHtml(FILE) + '</a>.</p>';
@@ -89,7 +89,7 @@
         if (!text || !text.trim()) throw new Error('empty');
         host.innerHTML = render(text);
         var h1 = host.querySelector('h1');
-        if (h1) document.title = 'Life Eco — ' + h1.textContent;
+        if (h1) document.title = 'Budgetakias: ' + h1.textContent;
       })
       .catch(fail);
   } catch (e) {
