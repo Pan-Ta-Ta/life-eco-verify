@@ -1,6 +1,6 @@
 # Privacy policy
 
-_Last updated 2027-01-01_
+_Last updated 2027-01-02_
 _Version v2.0_
 
 ## Introduction
@@ -276,7 +276,7 @@ We share personal information with third-party service providers only where nece
 
 **Cloud hosting, database, file storage and authentication.** Supabase stores the information in your account and handles registration and login.
 
-**Email delivery.** Resend delivers our emails, which are emails about your account, bucket invitations and support requests on their way to us. It receives the email address and the content of each email.
+**Email delivery.** Resend delivers our emails, which are emails about your account, bucket invitations, and support requests and feedback on their way to us. It receives the email address and the content of each email.
 
 **Website and web application.** Cloudflare delivers our pages and manages our domain name. It processes the IP address of each visitor.
 
