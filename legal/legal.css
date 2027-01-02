@@ -48,7 +48,10 @@ h2 {
   font-size: 18px; line-height: 1.35; margin: 32px 0 10px;
   letter-spacing: -.005em; color: var(--brand);
 }
+h3 { font-size: 16px; line-height: 1.4; margin: 20px 0 8px; }
 p { margin: 0 0 14px; }
+ul { margin: 0 0 14px; padding-left: 20px; }
+li { margin: 0 0 4px; }
 p.meta { color: var(--muted); font-size: 14px; margin: 0 0 4px; }
 .header { padding-bottom: 20px; border-bottom: 1px solid var(--hairline); margin-bottom: 8px; }
 a { color: var(--brand); }

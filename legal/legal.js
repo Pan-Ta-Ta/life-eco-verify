@@ -33,21 +33,50 @@
       .replace(/'/g, '&#39;');
   }
 
+  function withLead(text) {
+    return escapeHtml(text)
+      .replace(/^\*\*(.+?)\*\*/, '<strong>$1</strong>');
+  }
+
   // The dullest possible subset, matching `parseLegalMarkdown` in the app:
   // a `# ` title, italic `_…_` header lines, `## ` headings, blank-line
-  // separated paragraphs, and a `- ` list item drawn as its own paragraph.
+  // separated paragraphs, `### ` sub-headings, `- ` list items and a
+  // `**bold**` start of a paragraph or an item. The files
+  // hold no numbers: the headings are counted here, as the app counts them.
   function render(text) {
     var inHeader = true;
     var headerHtml = '';
     var bodyHtml = '';
+    var section = 0;
+    var sub = 0;
+    var list = false;
+
+    function listIs(open) {
+      if (open !== list) bodyHtml += open ? '<ul>' : '</ul>';
+      list = open;
+    }
 
     text.replace(/\r\n?/g, '\n').split(/\n\s*\n/).forEach(function (block) {
       block.split('\n').forEach(function (raw) {
         var line = raw.trim();
         if (!line) return;
+        listIs(!inHeader && line.indexOf('- ') === 0);
         if (line.indexOf('## ') === 0) {
           inHeader = false;
-          bodyHtml += '<h2>' + escapeHtml(line.slice(3).trim()) + '</h2>';
+          section += 1;
+          sub = 0;
+          bodyHtml += '<h2>' + section + '. ' +
+            escapeHtml(line.slice(3).trim()) + '</h2>';
+          return;
+        }
+        if (line.indexOf('### ') === 0) {
+          sub += 1;
+          bodyHtml += '<h3>' + section + '.' + sub + ' ' +
+            escapeHtml(line.slice(4).trim()) + '</h3>';
+          return;
+        }
+        if (list) {
+          bodyHtml += '<li>' + withLead(line.slice(2).trim()) + '</li>';
           return;
         }
         if (line.indexOf('# ') === 0) {
@@ -61,10 +90,11 @@
           return;
         }
         inHeader = false;
-        bodyHtml += '<p>' + escapeHtml(line) + '</p>';
+        bodyHtml += '<p>' + withLead(line) + '</p>';
       });
     });
 
+    listIs(false);
     return '<div class="header">' + headerHtml + '</div>' + bodyHtml;
   }
 
